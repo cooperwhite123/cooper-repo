@@ -62,7 +62,7 @@ main {
     grid-template-columns: repeat(1, minmax(0, 1fr));
     gap: 1rem;
     padding: 1rem;
-    background-image: url(IMG_6083.jpg);
+    background-image: url("IMG_6083.jpg");
     /* background-position: -500px; */
     background-size:auto;
 
