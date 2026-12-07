@@ -1,30 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-
-  <head>
+<head>
     <meta charset="UTF-8">
-    <title>css-relative-colors-START</title>
-    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer>  </script>
 
-  </head>
-    
-  <body>
-  <h1>Limited palette with CSS custom properties</h1>
-<div class="subsection">
-  <p>The colors in this page, from darkest to lightest, are all variations of the same base color. CSS "custom properties" (variables) make it easy to adjust them.</p>
-  <p>There will be no black or white, which can be jarring—only different combinations of foreground and background to create visual coherence.</p>
-</div>
-<div class="subsection">
-  <div class="panel">
-    <h3>Accent colors</h3>
-    <p>Highlight colors, such as <a href="https://example.com">hyperlinks</a>, can be a color from an opposite (or split-opposite) part of the spectrum.</p>
-  </div>
-  <div class="panel">
-    <h3>Reversing foreground and background colors</h3>
-    <p>To keep the number of variations down, the heading color above is the same as the background color of the body.</p>
-  </div>
-</div>
-    
-  </body>
-  
+</head>
+<body>
+
+        <!-- <img src="assets/photos/worm.gif"class="gif"> -->
+        
+        <!-- <h1 class = "header">
+            Common Earthworms
+        </h1> -->
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href=#music>Music</a></li>
+            <li><a href=#futureprojects> Future Projects</a></li>
+            <li><a href=#about>About</a></li>
+            <li><a href=#contact>Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <div class = "content"> 
+            <div class = "container1">
+                <section id="music"> <h2>Music</h2></section>
+                <div class="music-content">
+                    <div class="music-carousel" role="region" roledescription="carousel" aria-label="Music releases">
+                        <div class="carousel-slide" role="group" roledescription="slide" aria-label="1 of 2">
+                            <img src="assets/photos/album1.png" alt="Album 1 cover">
+                        </div>
+                        <div class="carousel-slide" role="group" roledescription="slide" aria-label="2 of 2" hidden>
+                            <img src="assets/photos/ep1.png" alt="EP 1 cover">
+                        </div>
+                        <div class="carousel-controls">
+                            <button type="button" class="carousel-previous" aria-label="Previous image"><</button>
+                            <span class="carousel-status" aria-live="polite">1 / 2</span>
+                            <button type="button" class="carousel-next" aria-label="Next image">></button>
+                        </div>
+                    </div>
+                    <section class="song-descriptions" aria-label="Song descriptions" aria-live="polite">
+                        <div class="song-description">
+                            <h3>Hate is a Strong Word</h3>
+                            <p>Evil Ahh Wizard<br>Honey Bunny<br>Hangout<br>Khaby Lame Mechanism<br>Striped Sweater</p>
+                            <p>Stoned by Lottery<br>Billtron 3000<br>Extra Sauce Packets<br>Homer, March, Bert, Lisa and Maggot<br>I Miss When Goon Meant Henchman</p>
+                        </div>
+                        <div class="song-description" hidden>
+                            <h3>Dont Frighten the Animal</h3>
+                            <p>Fisk<br>the (x) situation is [y]<br>shoot for the toilet, aim for the floor<br> I'm really gonna do it this time (part 3)</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+        <div class = "content"> 
+            <div class = "container2">
+                <section id="futureprojects"> <h2>Future Projects</h2></section>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, quo! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non excepturi facilis quam! Ipsam laborum quis saepe ab nemo ipsum reiciendis provident, ex distinctio sunt consequatur id similique omnis, earum iure voluptatibus nisi rerum temporibus incidunt aut impedit ad accusantium! Numquam!</p>    
+                </div>
+        </div>
+        <div class = "content"> 
+            <div class = "container3">
+                <section id="about"> <h2>About</h2></section>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, quo! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non excepturi facilis quam! Ipsam laborum quis saepe ab nemo ipsum reiciendis provident, ex distinctio sunt consequatur id similique omnis, earum iure voluptatibus nisi rerum temporibus incidunt aut impedit ad accusantium! Numquam!</p>
+            </div>
+        </div>
+        <div class = "content"> 
+            <div class = "container4">
+                <section id="contact"> <h2>Contact Us</h2></section>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, quo! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non excepturi facilis quam! Ipsam laborum quis saepe ab nemo ipsum reiciendis provident, ex distinctio sunt consequatur id similique omnis, earum iure voluptatibus nisi rerum temporibus incidunt aut impedit ad accusantium! Numquam!</p>
+            </div>
+        </div>
+    </main>
+</body>
 </html>
