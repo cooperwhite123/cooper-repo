@@ -22,3 +22,16 @@ if (carousel) {
     previousButton.addEventListener("click", () => showSlide(activeSlide - 1));
     nextButton.addEventListener("click", () => showSlide(activeSlide + 1));
 }
+
+document.querySelectorAll(".navbar a[href^='#']").forEach((link) => {
+    link.addEventListener("click", (event) => {
+        const target = document.getElementById(link.hash.slice(1));
+        const container = target?.closest(".content");
+
+        if (!container) return;
+
+        event.preventDefault();
+        history.pushState(null, "", link.hash);
+        container.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+});
